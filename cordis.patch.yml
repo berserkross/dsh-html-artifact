@@ -1,0 +1,7 @@
+# dsh-html-artifact bundle patch: inserts the plugin row into the web profile.
+# The node half (exports ".") is a no-op Cordis plugin; the browser half
+# (exports "./client", declared via dsh.client in package.json) registers the
+# `html` layer of the Chat Markdown fence slot.
+- insert:
+    - id: dsh-html-artifact
+      name: 'dsh-html-artifact'
